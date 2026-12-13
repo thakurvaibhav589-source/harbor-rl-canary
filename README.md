@@ -108,6 +108,6 @@ All six saved trials were recovered from their `trajectory.json` files into `job
 
 ---
 
-## Loom Video Demonstration
+## Project Walkthrough Video
 
-- **Public Loom Video Link**: `[PENDING — add public Loom URL after recording]`
+- **Video Demonstration**: [Watch Project Walkthrough](https://drive.google.com/file/d/1QKLNh5g1VsgdKG7VexlZf1Bz3ChIQC5x/view)
