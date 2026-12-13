@@ -1,0 +1,83 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 7,
+            "passed": 7,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1797187860.9460871,
+            "stop": 1797187861.154889
+        },
+        "tests": [
+            {
+                "name": "binary_test_suite.py::test_missing_cli_argument",
+                "status": "passed",
+                "duration": 0.05096658599904913,
+                "start": 1797187860.9529192,
+                "stop": 1797187861.0041702,
+                "retries": 0,
+                "file_path": "binary_test_suite.py"
+            },
+            {
+                "name": "binary_test_suite.py::test_extra_cli_arguments",
+                "status": "passed",
+                "duration": 0.029465494000760373,
+                "start": 1797187861.0043797,
+                "stop": 1797187861.0341291,
+                "retries": 0,
+                "file_path": "binary_test_suite.py"
+            },
+            {
+                "name": "binary_test_suite.py::test_status_filtering_and_json_output",
+                "status": "passed",
+                "duration": 0.019458790000498993,
+                "start": 1797187861.034392,
+                "stop": 1797187861.0541098,
+                "retries": 0,
+                "file_path": "binary_test_suite.py"
+            },
+            {
+                "name": "binary_test_suite.py::test_amount_precision_and_rounding",
+                "status": "passed",
+                "duration": 0.025662991001809132,
+                "start": 1797187861.0543938,
+                "stop": 1797187861.0802805,
+                "retries": 0,
+                "file_path": "binary_test_suite.py"
+            },
+            {
+                "name": "binary_test_suite.py::test_duplicate_tx_id_latest_timestamp_same_timezone",
+                "status": "passed",
+                "duration": 0.019471366998914164,
+                "start": 1797187861.0804853,
+                "stop": 1797187861.1002185,
+                "retries": 0,
+                "file_path": "binary_test_suite.py"
+            },
+            {
+                "name": "binary_test_suite.py::test_duplicate_tx_id_across_different_timezone_offsets",
+                "status": "passed",
+                "duration": 0.024840644000505563,
+                "start": 1797187861.1004045,
+                "stop": 1797187861.125504,
+                "retries": 0,
+                "file_path": "binary_test_suite.py"
+            },
+            {
+                "name": "binary_test_suite.py::test_empty_csv_returns_zero_summary",
+                "status": "passed",
+                "duration": 0.02873095699942496,
+                "start": 1797187861.12571,
+                "stop": 1797187861.1546946,
+                "retries": 0,
+                "file_path": "binary_test_suite.py"
+            }
+        ]
+    }
+}

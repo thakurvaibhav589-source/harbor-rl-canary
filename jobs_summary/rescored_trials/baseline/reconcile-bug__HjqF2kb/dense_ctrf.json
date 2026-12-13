@@ -1,0 +1,110 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 10,
+            "passed": 10,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1797187862.5195966,
+            "stop": 1797187862.9728162
+        },
+        "tests": [
+            {
+                "name": "test_state.py::test_cli_missing_argument",
+                "status": "passed",
+                "duration": 0.019433705001574708,
+                "start": 1797187862.5270197,
+                "stop": 1797187862.5468166,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_cli_extra_arguments",
+                "status": "passed",
+                "duration": 0.025200666999808163,
+                "start": 1797187862.5470738,
+                "stop": 1797187862.573051,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_cli_single_valid_dynamic_csvs",
+                "status": "passed",
+                "duration": 0.0888849470011337,
+                "start": 1797187862.5734687,
+                "stop": 1797187862.6630697,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_status_filtering_and_json_output",
+                "status": "passed",
+                "duration": 0.03221644899895182,
+                "start": 1797187862.6636178,
+                "stop": 1797187862.6960957,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_amount_precision_and_rounding",
+                "status": "passed",
+                "duration": 0.02477664100115362,
+                "start": 1797187862.696277,
+                "stop": 1797187862.721286,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_status_amount_randomized",
+                "status": "passed",
+                "duration": 0.08180724699923303,
+                "start": 1797187862.7214963,
+                "stop": 1797187862.8035312,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_empty_csv_returns_zero_summary",
+                "status": "passed",
+                "duration": 0.0199849050022749,
+                "start": 1797187862.8037534,
+                "stop": 1797187862.8239648,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_duplicate_tx_id_latest_timestamp_same_timezone",
+                "status": "passed",
+                "duration": 0.023121184000046924,
+                "start": 1797187862.824247,
+                "stop": 1797187862.847608,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_duplicate_tx_id_across_different_timezone_offsets",
+                "status": "passed",
+                "duration": 0.018805014002282405,
+                "start": 1797187862.847838,
+                "stop": 1797187862.8670218,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_duplicate_tx_id_timezone_randomized",
+                "status": "passed",
+                "duration": 0.10483923999890976,
+                "start": 1797187862.8672504,
+                "stop": 1797187862.9726362,
+                "retries": 0,
+                "file_path": "test_state.py"
+            }
+        ]
+    }
+}

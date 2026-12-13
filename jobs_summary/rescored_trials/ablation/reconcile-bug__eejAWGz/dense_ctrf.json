@@ -1,0 +1,110 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 10,
+            "passed": 10,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1797187866.12357,
+            "stop": 1797187866.6009822
+        },
+        "tests": [
+            {
+                "name": "tasks/reconcile-bug/tests/test_state.py::test_cli_missing_argument",
+                "status": "passed",
+                "duration": 0.022411373001887114,
+                "start": 1797187866.1387947,
+                "stop": 1797187866.1615417,
+                "retries": 0,
+                "file_path": "tasks/reconcile-bug/tests/test_state.py"
+            },
+            {
+                "name": "tasks/reconcile-bug/tests/test_state.py::test_cli_extra_arguments",
+                "status": "passed",
+                "duration": 0.02922690000013972,
+                "start": 1797187866.161742,
+                "stop": 1797187866.1913855,
+                "retries": 0,
+                "file_path": "tasks/reconcile-bug/tests/test_state.py"
+            },
+            {
+                "name": "tasks/reconcile-bug/tests/test_state.py::test_cli_single_valid_dynamic_csvs",
+                "status": "passed",
+                "duration": 0.06950167900140514,
+                "start": 1797187866.1922462,
+                "stop": 1797187866.2619886,
+                "retries": 0,
+                "file_path": "tasks/reconcile-bug/tests/test_state.py"
+            },
+            {
+                "name": "tasks/reconcile-bug/tests/test_state.py::test_status_filtering_and_json_output",
+                "status": "passed",
+                "duration": 0.029934125999716343,
+                "start": 1797187866.2622018,
+                "stop": 1797187866.2926884,
+                "retries": 0,
+                "file_path": "tasks/reconcile-bug/tests/test_state.py"
+            },
+            {
+                "name": "tasks/reconcile-bug/tests/test_state.py::test_amount_precision_and_rounding",
+                "status": "passed",
+                "duration": 0.026139640003748355,
+                "start": 1797187866.2929196,
+                "stop": 1797187866.3193457,
+                "retries": 0,
+                "file_path": "tasks/reconcile-bug/tests/test_state.py"
+            },
+            {
+                "name": "tasks/reconcile-bug/tests/test_state.py::test_status_amount_randomized",
+                "status": "passed",
+                "duration": 0.08932377499877475,
+                "start": 1797187866.3196118,
+                "stop": 1797187866.4091558,
+                "retries": 0,
+                "file_path": "tasks/reconcile-bug/tests/test_state.py"
+            },
+            {
+                "name": "tasks/reconcile-bug/tests/test_state.py::test_empty_csv_returns_zero_summary",
+                "status": "passed",
+                "duration": 0.030653638001240324,
+                "start": 1797187866.409357,
+                "stop": 1797187866.4402368,
+                "retries": 0,
+                "file_path": "tasks/reconcile-bug/tests/test_state.py"
+            },
+            {
+                "name": "tasks/reconcile-bug/tests/test_state.py::test_duplicate_tx_id_latest_timestamp_same_timezone",
+                "status": "passed",
+                "duration": 0.02452818899837439,
+                "start": 1797187866.4404428,
+                "stop": 1797187866.4652562,
+                "retries": 0,
+                "file_path": "tasks/reconcile-bug/tests/test_state.py"
+            },
+            {
+                "name": "tasks/reconcile-bug/tests/test_state.py::test_duplicate_tx_id_across_different_timezone_offsets",
+                "status": "passed",
+                "duration": 0.025011886000356753,
+                "start": 1797187866.4654813,
+                "stop": 1797187866.490742,
+                "retries": 0,
+                "file_path": "tasks/reconcile-bug/tests/test_state.py"
+            },
+            {
+                "name": "tasks/reconcile-bug/tests/test_state.py::test_duplicate_tx_id_timezone_randomized",
+                "status": "passed",
+                "duration": 0.10963868999897386,
+                "start": 1797187866.490944,
+                "stop": 1797187866.60079,
+                "retries": 0,
+                "file_path": "tasks/reconcile-bug/tests/test_state.py"
+            }
+        ]
+    }
+}

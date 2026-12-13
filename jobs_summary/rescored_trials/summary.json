@@ -1,0 +1,104 @@
+{
+  "groups": {
+    "baseline": {
+      "mean_binary_reward": 1.0,
+      "mean_dense_reward": 1.0
+    },
+    "ablation": {
+      "mean_binary_reward": 1.0,
+      "mean_dense_reward": 1.0
+    }
+  },
+  "trials": [
+    {
+      "group": "baseline",
+      "trial_id": "reconcile-bug__E3jCNHB",
+      "status": "recovered",
+      "snapshot": "jobs_summary/rescored_trials/baseline/reconcile-bug__E3jCNHB/reconcile.py",
+      "binary_reward": 1.0,
+      "dense_reward": 1.0,
+      "dense_breakdown": {
+        "cli": "0.20/0.20",
+        "status_amount": "0.30/0.30",
+        "dedup_timezone": "0.50/0.50"
+      },
+      "binary_advantage": 0.0,
+      "dense_advantage": 0.0
+    },
+    {
+      "group": "baseline",
+      "trial_id": "reconcile-bug__HjqF2kb",
+      "status": "recovered",
+      "snapshot": "jobs_summary/rescored_trials/baseline/reconcile-bug__HjqF2kb/reconcile.py",
+      "binary_reward": 1.0,
+      "dense_reward": 1.0,
+      "dense_breakdown": {
+        "cli": "0.20/0.20",
+        "status_amount": "0.30/0.30",
+        "dedup_timezone": "0.50/0.50"
+      },
+      "binary_advantage": 0.0,
+      "dense_advantage": 0.0
+    },
+    {
+      "group": "baseline",
+      "trial_id": "reconcile-bug__U53XHkJ",
+      "status": "recovered",
+      "snapshot": "jobs_summary/rescored_trials/baseline/reconcile-bug__U53XHkJ/reconcile.py",
+      "binary_reward": 1.0,
+      "dense_reward": 1.0,
+      "dense_breakdown": {
+        "cli": "0.20/0.20",
+        "status_amount": "0.30/0.30",
+        "dedup_timezone": "0.50/0.50"
+      },
+      "binary_advantage": 0.0,
+      "dense_advantage": 0.0
+    },
+    {
+      "group": "ablation",
+      "trial_id": "reconcile-bug__KLarHdQ",
+      "status": "recovered",
+      "snapshot": "jobs_summary/rescored_trials/ablation/reconcile-bug__KLarHdQ/reconcile.py",
+      "binary_reward": 1.0,
+      "dense_reward": 1.0,
+      "dense_breakdown": {
+        "cli": "0.20/0.20",
+        "status_amount": "0.30/0.30",
+        "dedup_timezone": "0.50/0.50"
+      },
+      "binary_advantage": 0.0,
+      "dense_advantage": 0.0
+    },
+    {
+      "group": "ablation",
+      "trial_id": "reconcile-bug__eejAWGz",
+      "status": "recovered",
+      "snapshot": "jobs_summary/rescored_trials/ablation/reconcile-bug__eejAWGz/reconcile.py",
+      "binary_reward": 1.0,
+      "dense_reward": 1.0,
+      "dense_breakdown": {
+        "cli": "0.20/0.20",
+        "status_amount": "0.30/0.30",
+        "dedup_timezone": "0.50/0.50"
+      },
+      "binary_advantage": 0.0,
+      "dense_advantage": 0.0
+    },
+    {
+      "group": "ablation",
+      "trial_id": "reconcile-bug__rnavETB",
+      "status": "recovered",
+      "snapshot": "jobs_summary/rescored_trials/ablation/reconcile-bug__rnavETB/reconcile.py",
+      "binary_reward": 1.0,
+      "dense_reward": 1.0,
+      "dense_breakdown": {
+        "cli": "0.20/0.20",
+        "status_amount": "0.30/0.30",
+        "dedup_timezone": "0.50/0.50"
+      },
+      "binary_advantage": 0.0,
+      "dense_advantage": 0.0
+    }
+  ]
+}
